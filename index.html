@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Registration</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+
+  <h2 id="title">Student Registration Form</h2>
+
+  <div class="form-box">
+    <form id="regForm" onsubmit="return validateForm();">
+      <label>Username:</label>
+      <input type="text" id="username" class="field">
+
+      <label>Email:</label>
+      <input type="text" id="email" class="field">
+
+      <label>Phone:</label>
+      <input type="text" id="phone" class="field">
+
+      <label>Password:</label>
+      <input type="password" id="password" class="field">
+
+      <label>Confirm Password:</label>
+      <input type="password" id="confirmPassword" class="field">
+
+      <button type="submit" id="submitBtn">Register</button>
+    </form>
+
+    <p id="msg"></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
